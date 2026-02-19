@@ -19,9 +19,9 @@ st.write("This app loads pre-trained solar models and predicts Power Generated."
 # -------------------------------
 @st.cache_resource
 def load_models():
-    lin_model = joblib.load("solar_linear_model.pkl")
-    dt_model = joblib.load("solar_decision_tree_model.pkl")
-    rf_model = joblib.load("solar_random_forest_model.pkl")
+    lin_model = joblib.load("linear_model.pkl")
+    dt_model = joblib.load("random_forest_model.pkl")
+    rf_model = joblib.load("gradient_boosting_model.pkl")
     return lin_model, dt_model, rf_model
 
 lin_model, dt_model, rf_model = load_models()
